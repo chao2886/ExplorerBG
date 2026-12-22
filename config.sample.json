@@ -1,0 +1,8 @@
+{
+  "opacity": 0.3,
+  "default": "images/default.jpg",
+  "folders": {
+    "D:\\Pictures\\Wallpapers": { "image": "images/ai.jpg" },
+    "D:\\Pictures\\Wallpapers\\models": { "image": "images/models.jpg", "opacity": 0.25 }
+  }
+}
